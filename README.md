@@ -6,5 +6,5 @@ Because the majority of the data I use comes from elsewhere, I'm not uploading i
 
 
 
-### for of github.com/bmill42/Tennis-Analytics
-try to fix it....
+### try to fix it....
+github.com/bmill42/Tennis-Analytics
